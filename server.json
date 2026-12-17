@@ -1,0 +1,28 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "app.earthandhound/earth-and-hound",
+  "title": "Earth and Hound",
+  "description": "Read-only veterinary-aligned canine thunderstorm, fireworks, and separation calm guidelines plus national fireworks calendar watch.",
+  "version": "1.0.0",
+  "websiteUrl": "https://earthandhound.app/fireworks-calm-toolkit/",
+  "repository": {
+    "url": "https://github.com/danielbilsborough/earth-and-hound-mcp",
+    "source": "github",
+    "id": "1500489558"
+  },
+  "icons": [
+    {
+      "src": "https://earthandhound.app/assets/app-icon-1024.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "1024x1024"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.earthandhound.app/mcp"
+    }
+  ]
+}

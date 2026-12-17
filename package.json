@@ -1,0 +1,41 @@
+{
+  "name": "earth-and-hound-mcp",
+  "version": "1.0.0",
+  "description": "MCP stdio bridge for Earth and Hound: read-only veterinary-aligned canine thunderstorm, fireworks, and separation calm guidelines plus fireworks calendar watch.",
+  "type": "module",
+  "bin": {
+    "earth-and-hound-mcp": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "stdio": "node bin/cli.mjs"
+  },
+  "files": [
+    "bin/",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "dogs",
+    "pet-care",
+    "dog-anxiety",
+    "fireworks",
+    "thunderstorm",
+    "canine-calm",
+    "brown-noise"
+  ],
+  "author": "Daniel Bilsborough <support@earthandhound.app>",
+  "license": "MIT",
+  "homepage": "https://earthandhound.app/fireworks-calm-toolkit/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/danielbilsborough/earth-and-hound-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/danielbilsborough/earth-and-hound-mcp/issues"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
